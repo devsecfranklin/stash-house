@@ -5,8 +5,8 @@
 - **Project:** Stash House V2 (`stash-exec`)
 - **Version:** 2.0.0
 - **Date:** 2026-11-20
-- **Author:** Franklin Diaz (`franklin@bitsmasher.net` / `franklin.diaz@ucdenver.edu`)
-- **Affiliation:** University of Colorado Denver / Bitsmasher Labs
+- **Author:** Franklin E. Diaz (`franklin@bitsmasher.net` / `franklin.diaz@ucdenver.edu`) — ORCID: [0000-0003-4586-8500](https://orcid.org/0000-0003-4586-8500)
+- **Affiliation:** University of Colorado Denver / Bitsmasher Lab
 - **Target Grant Programs:**
   - Google AI for Privacy, Safety & Security (PSS) Award — Primary ($100K)
   - NSF Secure and Trustworthy Cyberspace (SaTC) — Supporting / Infrastructure Core
@@ -172,6 +172,6 @@ flowchart LR
 
 ## 6. Document Navigation & Index
 
-- [docs/README.md](file:///home/franklin/Documents/research/stash-house/docs/README.md) — Documentation index and quickstart guide.
-- [docs/HLD.md](file:///home/franklin/Documents/research/stash-house/docs/HLD.md) — This document (System High-Level Design).
-- [docs/archive/v1-legacy/](file:///home/franklin/Documents/research/stash-house/docs/archive/v1-legacy) — Historical V1 assets (local pass setup, drawio schemas, initial raw notes).
+- [docs/README.md](README.md) — Documentation index and quickstart guide.
+- [docs/HLD.md](HLD.md) — This document (System High-Level Design).
+- `docs/archive/v1-legacy/` — Historical V1 assets (local pass setup, drawio schemas, initial raw notes; see `v1.0` tag).

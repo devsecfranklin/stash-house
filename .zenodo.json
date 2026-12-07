@@ -2,6 +2,8 @@
   "title": "Project Stash House: Zero-Trust Runtime Credential Containment and the Materialization Boundary for Autonomous Agents",
   "description": "Project Stash House V2 introduces a zero-trust runtime credential containment architecture built around the Zero-Agent-Read Principle: an autonomous LLM agent must never possess read or decrypt access to plaintext credentials. Authority is materialized strictly in-memory at execution time via a dedicated execution envelope (stash-exec) with short-lived downscoped token minting, and output streams are scrubbed via a context scrubbing gate before reaching agent perception context.",
   "upload_type": "software",
+  "version": "2.0.0",
+  "license": "MIT",
   "access_right": "open",
   "language": "eng",
   "creators": [
