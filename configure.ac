@@ -14,8 +14,6 @@ AC_ARG_ENABLE([debug],
 esac],[debug=false])
 AM_CONDITIONAL([DEBUG], [test x$debug = xtrue])
 
-LT_INIT
-
 AC_CONFIG_COMMANDS([stash-house-build],
  [echo "(⊃｡•‿•｡)⊃━⭑･ﾟﾟ･*:༅｡.｡༅:*ﾟ:*:✼✿ Configuring for $mypkgname v2.0.0 ☽༓･*˚⁺‧"],
  [mypkgname=$PACKAGE_NAME])
