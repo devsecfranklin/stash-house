@@ -7,24 +7,21 @@
 
 % Other possible values are: 1610, 149, 54, 43 and 32.
 % By default, it is to 128mm by 96mm(4:3)
-\documentclass[aspectratio=169]{beamer}
-%\setbeamertemplate{headline navigation symbols}{} 	% no navigation symbols
-\usetheme{Warsaw}
-\usecolortheme{seahorse}
+\documentclass[aspectratio=169,11pt]{beamer}
+\input{preamble}
 \usepackage[absolute,overlay]{textpos} % Text positioning
 
 
 %Information to be included in the title page:
-\title{Stash House}
+\title[Stash House]{Stash House}
 \subtitle{A Toolkit to Collect and Hide Local Secrets}
-\author{Franklin D.}
+\author{Franklin E.~Diaz (Principal Investigator)}
+\institute{Bitsmasher Lab (\texttt{lab.bitsmasher.net}) \quad $\cdot$ \quad University of Colorado Denver}
 \date{2025}
+\titlegraphic{\includegraphics[height=0.85cm]{../static/images/ucd-wide.jpg}}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% SECTION
 
-\usepackage[T1]{fontenc}
-\usepackage{lmodern}
-\usepackage{tikz}
 \usetikzlibrary{positioning,calc,shadings}
 
 \tikzset{section number/.style={
@@ -113,23 +110,15 @@
 
 \begin{document}
 
-{
-\usebackgroundtemplate{\includegraphics[width=\paperwidth]{../static/images/Gemini\_Generated\_Image\_57v54w57v54w57v5.png}}%
-\begin{frame}
+\begin{frame}[plain]
 	\titlepage
     \note[item]{https://www.youtube.com/watch?v=DYDT165LGBY}
 \end{frame}
-}
 
 %\begin{frame}
 %	\frametitle{Table of Contents}
 %	\tableofcontents
 %\end{frame}
-
-% you can uncomment one of these for the whole doc, or add at the start of each section as desired
-\usebackgroundtemplate{\includegraphics[width=\paperwidth]{../static/images/field.jpg}}
-%\usebackgroundtemplate{\includegraphics[width=\paperwidth]{../images/landscape.jpg}}
-%\usebackgroundtemplate{\includegraphics[width=\paperwidth]{../images/tree.jpg}}
 
 \sectionsubtitle{The Lost Art of Keeping a Secret}
 \section{Introduction}
