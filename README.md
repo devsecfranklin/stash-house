@@ -1,6 +1,7 @@
 # Project Stash House
 
 [![markdown](https://github.com/n0ctilucent/stash-house/actions/workflows/markdown.yml/badge.svg)](https://github.com/n0ctilucent/stash-house/actions/workflows/markdown.yml)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--4586--8500-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-4586-8500)
 
 > **Stash House V2:** Zero-Trust Runtime Credential Containment and the Materialization Boundary for Autonomous Agents.
 
@@ -111,19 +112,26 @@ stash-house/
 │   ├── HLD-TRACK1-GOOGLE-AI-PSS.md       # Track 1 HLD (Google AI PSS Award)
 │   ├── HLD-TRACK2-NSF-SATC-FEDERATION.md # Track 2 HLD (NSF SaTC / GCP Bridge)
 │   ├── HLD.md              # Unified High-Level Design (v2.0)
-│   ├── README.md           # Documentation map and decision matrix
-│   └── archive/v1-legacy/  # Historical 2025 developer pass tutorials and notes
+│   └── README.md           # Documentation map and decision matrix
 └── paper/                  # Research paper drafts and formal LaTeX source
 ```
 
-- **[docs/HLD-TRACK1-GOOGLE-AI-PSS.md](file:///home/franklin/Documents/research/stash-house/docs/HLD-TRACK1-GOOGLE-AI-PSS.md):** Track 1 High-Level Design (Google AI PSS Award).
-- **[docs/HLD-TRACK2-NSF-SATC-FEDERATION.md](file:///home/franklin/Documents/research/stash-house/docs/HLD-TRACK2-NSF-SATC-FEDERATION.md):** Track 2 High-Level Design (NSF SaTC / GCP Infrastructure).
-- **[docs/README.md](file:///home/franklin/Documents/research/stash-house/docs/README.md):** Documentation index and comparative decision matrix.
+- **[docs/HLD-TRACK1-GOOGLE-AI-PSS.md](docs/HLD-TRACK1-GOOGLE-AI-PSS.md):** Track 1 High-Level Design (Google AI PSS Award).
+- **[docs/HLD-TRACK2-NSF-SATC-FEDERATION.md](docs/HLD-TRACK2-NSF-SATC-FEDERATION.md):** Track 2 High-Level Design (NSF SaTC / GCP Infrastructure).
+- **[docs/README.md](docs/README.md):** Documentation index and comparative decision matrix.
 
 ---
 
 ## Authors & Citation
 
-- **Franklin Diaz** (`franklin@bitsmasher.net` / `franklin.diaz@ucdenver.edu`)
-- **Institution:** University of Colorado Denver / Bitsmasher Labs
+- **Franklin E. Diaz** (`franklin@bitsmasher.net` / `franklin.diaz@ucdenver.edu`) — ORCID: [0000-0003-4586-8500](https://orcid.org/0000-0003-4586-8500)
+- **Institution:** University of Colorado Denver / Bitsmasher Lab
+- **License:** [MIT](LICENSE)
 - **Repository:** [https://github.com/n0ctilucent/stash-house](https://github.com/n0ctilucent/stash-house)
+
+## References
+
+- Anthropic. *Claude Code: Agentic Coding Tool*. <https://docs.anthropic.com/en/docs/claude-code>
+- Google DeepMind. *Gemini Models & Vertex AI*. <https://ai.google.dev/gemini-api/docs>
+- OpenClaw Project. *OpenClaw Autonomous Agent Runtime*. <https://github.com/openclaw/openclaw>
+- Significant Gravitas. *AutoGPT: An Autonomous GPT-4 Experiment*. <https://github.com/Significant-Gravitas/AutoGPT>

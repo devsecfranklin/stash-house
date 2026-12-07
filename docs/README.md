@@ -10,9 +10,9 @@ Welcome to the documentation suite for **Project Stash House**. The project is o
 
 | Document | Target Program | Focus Area | Status |
 | :--- | :--- | :--- | :--- |
-| **[HLD-TRACK1-GOOGLE-AI-PSS.md](file:///home/franklin/Documents/research/stash-house/docs/HLD-TRACK1-GOOGLE-AI-PSS.md)** | **Google AI for Privacy, Safety & Security (PSS) Award** ($100K) | **Agentic Runtime Credential Containment & Perception Membrane (`stash-exec`):** In-memory secret injection, PTY stream interception, and real-time Shannon entropy output scrubbing for autonomous LLM agents. | **Ready for Review** |
-| **[HLD-TRACK2-NSF-SATC-FEDERATION.md](file:///home/franklin/Documents/research/stash-house/docs/HLD-TRACK2-NSF-SATC-FEDERATION.md)** | **NSF Secure and Trustworthy Cyberspace (SaTC)** / **GCP Credits** ($5,000.00) | **Enterprise Identity Federation & Cloud-Native Boundary:** Bridging campus Kerberos/LDAP roots to GKE Autopilot, Cloud HA VPN, Secret Manager, and CURC Alpine HPC with non-repudiable audit trails. | **Ready for Review** |
-| **[archive/v1-legacy/](file:///home/franklin/Documents/research/stash-house/docs/archive/v1-legacy)** | Historical Archives (2025–2026) | Original human-developer `pass` tutorials, early LaTeX paper drafts, and raw exploratory notes. | **Archived** |
+| **[HLD-TRACK1-GOOGLE-AI-PSS.md](HLD-TRACK1-GOOGLE-AI-PSS.md)** | **Google AI for Privacy, Safety & Security (PSS) Award** ($100K) | **Agentic Runtime Credential Containment & Perception Membrane (`stash-exec`):** In-memory secret injection, PTY stream interception, and real-time Shannon entropy output scrubbing for autonomous LLM agents. | **Ready for Review** |
+| **[HLD-TRACK2-NSF-SATC-FEDERATION.md](HLD-TRACK2-NSF-SATC-FEDERATION.md)** | **NSF Secure and Trustworthy Cyberspace (SaTC)** / **GCP Credits** ($5,000.00) | **Enterprise Identity Federation & Cloud-Native Boundary:** Bridging campus Kerberos/LDAP roots to GKE Autopilot, Cloud HA VPN, Secret Manager, and CURC Alpine HPC with non-repudiable audit trails. | **Ready for Review** |
+| `archive/v1-legacy/` | Historical Archives (2025–2026) | Original human-developer `pass` tutorials, early LaTeX paper drafts, and raw exploratory notes (see `v1.0` tag). | **Archived** |
 
 ---
 
@@ -44,7 +44,7 @@ Both tracks adhere to the **Zero-Agent-Read Principle**:
 
 ## 4. Historical Archive (`v1-legacy`)
 
-The [archive/v1-legacy](file:///home/franklin/Documents/research/stash-house/docs/archive/v1-legacy) directory preserves foundational assets from the 2025 project inception:
+The `archive/v1-legacy` directory (preserved on the `v1.0` tag) contains foundational assets from the 2025 project inception:
 
 - `abstract.md` & `stash.md`: Initial local credential hygiene guides for human developers.
 - `keyringer.md`: Keyringer repository reference.

@@ -5,8 +5,8 @@
 - **Project:** Stash House V2 — Track 1 (`stash-exec`)
 - **Document Version:** 2.0.0-Track1
 - **Date:** 2026-11-20
-- **Author:** Franklin Diaz (`franklin@bitsmasher.net` / `franklin.diaz@ucdenver.edu`)
-- **Affiliation:** University of Colorado Denver / Bitsmasher Labs
+- **Author:** Franklin E. Diaz (`franklin@bitsmasher.net` / `franklin.diaz@ucdenver.edu`) — ORCID: [0000-0003-4586-8500](https://orcid.org/0000-0003-4586-8500)
+- **Affiliation:** University of Colorado Denver / Bitsmasher Lab
 - **Target Grant:** Google AI for Privacy, Safety & Security (PSS) Award ($100,000 unrestricted research gift)
 
 ---

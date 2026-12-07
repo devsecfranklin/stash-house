@@ -1,14 +1,11 @@
 # Slides
 
-## Outline
+Beamer slide deck for Project Stash House (`stash.tex` + `preamble.tex`), styled with the Bitsmasher Lab / CU Denver theme (`metropolis`).
 
-* Project Goals
-* Your local environment is probably a hot mess.
-* Setting Up
-  * Create a Repository on GH
-  * Installing tools
-* Finding Tokens
-* Saving Tokens
-* Using Tokens
-* Drawbacks
-  * Have to store GPG key locally.
+## Build
+
+```sh
+make slides
+```
+
+Requires `latexmk` and `pdflatex` (no `--shell-escape` required).

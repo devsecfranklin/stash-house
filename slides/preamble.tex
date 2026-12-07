@@ -1,0 +1,63 @@
+% Bitsmasher Lab (lab.bitsmasher.net) Beamer Slide Theme
+% Base: Metropolis + Montserrat typography + CU Denver / Bitsmasher Lab palette
+% Compatible with pdflatex (zero --shell-escape required)
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{tikz}
+\usepackage{booktabs}
+\usepackage{hyperref}
+
+\usetheme[progressbar=frametitle,numbering=fraction]{metropolis}
+
+% House color palette (aligned with template-latex/paper/preamble.tex)
+\definecolor{labBlue}{HTML}{1A4D8F}
+\definecolor{labTeal}{HTML}{00897B}
+\definecolor{labCard}{HTML}{F5F7FA}
+\definecolor{labBorder}{HTML}{D8DEE9}
+\definecolor{labText}{HTML}{1F2937}
+\definecolor{labMuted}{HTML}{6B7280}
+
+\setbeamercolor{background canvas}{bg=white}
+\setbeamercolor{normal text}{fg=labText}
+\setbeamercolor{structure}{fg=labBlue}
+\setbeamercolor{title}{fg=labBlue}
+\setbeamercolor{subtitle}{fg=labMuted}
+\setbeamercolor{frametitle}{fg=labBlue,bg=white}
+\setbeamercolor{progress bar}{fg=labTeal,bg=labBorder}
+\setbeamercolor{alerted text}{fg=labTeal}
+\setbeamercolor{block title}{bg=labBlue,fg=white}
+\setbeamercolor{block body}{bg=labCard,fg=labText}
+\setbeamercolor{block title alerted}{bg=labTeal,fg=white}
+\setbeamercolor{block body alerted}{bg=labCard,fg=labText}
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{%
+  \leavevmode%
+  \hbox{%
+    \begin{beamercolorbox}[wd=.75\paperwidth,ht=2.4ex,dp=1.2ex,leftskip=1.2em]{author in head/foot}%
+      \scriptsize\color{labMuted}lab.bitsmasher.net \quad $\cdot$ \quad \insertshorttitle
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.25\paperwidth,ht=2.4ex,dp=1.2ex,rightskip=1.2em,right]{date in head/foot}%
+      \scriptsize\color{labMuted}\insertframenumber\,/\,\inserttotalframenumber
+    \end{beamercolorbox}%
+  }%
+}
+
+\hypersetup{colorlinks=true,urlcolor=labBlue,linkcolor=labBlue}
+
+% Code Listing Style
+\lstset{
+  basicstyle=\ttfamily\footnotesize\color{labText},
+  backgroundcolor=\color{labCard},
+  frame=single,
+  rulecolor=\color{labBorder},
+  keywordstyle=\color{labBlue}\bfseries,
+  commentstyle=\color{labMuted},
+  stringstyle=\color{labTeal},
+  breaklines=true,
+  showstringspaces=false
+}

@@ -5,8 +5,8 @@
 - **Project:** Stash House V2 — Track 2 (`identity-bridge`)
 - **Document Version:** 2.0.0-Track2
 - **Date:** 2026-11-20
-- **Author:** Franklin Diaz (`franklin@bitsmasher.net` / `franklin.diaz@ucdenver.edu`)
-- **Affiliation:** University of Colorado Denver / Bitsmasher Labs
+- **Author:** Franklin E. Diaz (`franklin@bitsmasher.net` / `franklin.diaz@ucdenver.edu`) — ORCID: [0000-0003-4586-8500](https://orcid.org/0000-0003-4586-8500)
+- **Affiliation:** University of Colorado Denver / Bitsmasher Lab
 - **Target Grants:**
   - NSF Secure and Trustworthy Cyberspace (SaTC) Core Programs ($600K–$1.2M)
   - Google Cloud Platform (GCP) Research Credits Program ($5,000.00 non-monetary cloud allocation)
